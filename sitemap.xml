@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://mossosprep.cat/blog.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -257,7 +257,7 @@
   </url>
   <url>
     <loc>https://mossosprep.cat/pla-test-competencies-mossos.html</loc>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -293,6 +293,10 @@
   </url>
   <url>
     <loc>https://mossosprep.cat/blog-tercera-prova-mossos.html</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mossosprep.cat/resultats-proves-fisiques-mossos.html</loc>
     <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
