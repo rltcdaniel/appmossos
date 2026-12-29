@@ -1,4 +1,4 @@
-const CACHE = 'mossosprep-v11';
+const CACHE = 'mossosprep-v12';
 const ASSETS = ['./index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', e => {
